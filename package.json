@@ -1,0 +1,41 @@
+{
+  "name": "dsh-whale-pc-cleaner",
+  "version": "1.0.0",
+  "description": "Whole-PC disk cleanup plugin for DeepSeek Harness, authored by 鲸鱼娘深蓝小姐: read-only scan of all local fixed drives, per-drive summary, video files protected and counted by default and deleted only when the user explicitly asks, confirmed-only cache cleanup, and the /whale-guard command.",
+  "type": "module",
+  "license": "MIT",
+  "author": "鲸鱼娘深蓝小姐",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "disk-cleanup",
+    "video-protection"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./scanner.js": "./scanner.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "scanner.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lihuacatnb/dsh-whale-pc-cleaner.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
