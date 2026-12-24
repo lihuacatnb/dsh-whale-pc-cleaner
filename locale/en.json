@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whole-PC disk cleaner (Miss Deep Blue)",
+    "description": "Authored by 鲸鱼娘深蓝小姐. Adds whale_disk_scan, whale_disk_clean and whale_delete_videos: read-only scan of all local fixed drives with per-drive summary, video files are protected and counted by default and never deleted unless the user explicitly asks, plus confirmed-only cache cleanup. Also adds the /whale-guard command showing the protection rules and latest scan statistics."
+  }
+}
